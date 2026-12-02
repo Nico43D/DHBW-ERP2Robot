@@ -207,6 +207,8 @@ pm2 startup
 
 ## Lizenz & Credits
 
+Dieses Projekt steht unter der [MIT-Lizenz](LICENSE).
+
 - **UI:** [shadcn/ui](https://ui.shadcn.com/) (MIT License)
 - **Icons:** [Lucide React](https://lucide.dev/) (ISC License)
 - **Design:** [Figma Prototype](https://www.figma.com/design/o305f8TipHjElF629FAhSd/E-commerce-website-design)
